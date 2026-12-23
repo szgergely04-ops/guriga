@@ -152,3 +152,4 @@ details>div{padding-bottom:16px}details .blokk{margin-top:0}
 @media (prefers-reduced-motion:reduce){.kl-kep,.kl-hat{transition:none}}
 .mutat{background:var(--eg);border-radius:14px;overflow:hidden;padding-bottom:10px}
 @media (max-width:384px){.sor,.szerk .f{gap:10px}.sor .kis,.szerk .kis{width:84px;height:58px}}
+.edz .felolvi:not([aria-pressed=true]){background:#fff}
